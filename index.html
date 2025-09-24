@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Student Registration Portal</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <!-- Registration Form -->
+  <section class="form-section">
+    <h2>Register</h2>
+    <form id="registrationForm" novalidate>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+      <small id="passwordHelp">Password must be at least 6 characters</small>
+
+      <button type="submit">Register</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Interactive Section: FAQ -->
+  <section class="faq-section">
+    <h2>FAQs</h2>
+    <div class="faq-item">
+      <button class="faq-question">What is this portal?</button>
+      <div class="faq-answer">This is a demo student registration portal.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Is my data safe?</button>
+      <div class="faq-answer">Yes! Your data is only used for learning purposes.</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
